@@ -1,0 +1,18 @@
+.idea
+
+# python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# wandb
+wandb/
+**/wandb/
+
+# pytorch checkpoints
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.bin
